@@ -36,6 +36,12 @@ const stats = [
 
 const experience = [
   {
+    role: "Junior software engineer",
+    org: "MTMN Digital",
+    period: "Nov 2026 – now",
+    detail: "Part-time engineering role alongside my degree.",
+  },
+  {
     role: "Co-founder & software developer",
     org: "Bynle",
     period: "May 2025 – now",
