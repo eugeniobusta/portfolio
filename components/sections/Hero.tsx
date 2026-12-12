@@ -352,7 +352,7 @@ export default function Hero({ onGameOpen, isCollapsing }: HeroProps) {
             animate={isCollapsing ? out.simplicity : "visible"}
             className="text-sm text-muted/60 italic font-serif mb-10"
           >
-            A mobile app in beta, a voice-to-calendar AI tool, and client work through my studio, Bynle.
+            A mobile app in beta, a voice-to-calendar AI tool, and a part-time job as a junior software engineer.
             Looking for a summer 2027 software engineering internship.
           </motion.p>
 
