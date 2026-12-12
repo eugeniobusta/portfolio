@@ -42,16 +42,16 @@ const experience = [
     detail: "Part-time engineering role alongside my degree.",
   },
   {
-    role: "Co-founder & software developer",
-    org: "Bynle",
-    period: "May 2025 – now",
-    detail: "3-person studio building custom websites and web apps for small businesses. 6+ clients.",
-  },
-  {
     role: "Undergraduate lab tutor",
     org: "DCU School of Computing",
     period: "Sept 2026 – now",
     detail: "Weekly labs (4 h/week) for first-year Computer Programming I and II (Python).",
+  },
+  {
+    role: "Co-founder & software developer",
+    org: "Bynle",
+    period: "May 2025 – 2026",
+    detail: "3-person studio building custom websites and web apps for small businesses. 6+ clients.",
   },
 ];
 
