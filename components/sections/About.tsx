@@ -55,6 +55,12 @@ const experience = [
   },
 ];
 
+const results = [
+  { result: "2nd place",      event: "Claude Code Impact Lab, with Sundown"  },
+  { result: "Global Nominee", event: "NASA Space Apps Athlone, as team lead" },
+  { result: "Team award",     event: "OSI Hackathon, Spectral Identifier"    },
+];
+
 export default function About() {
   return (
     <section id="about" className="section-pad border-t border-frame">
@@ -161,6 +167,28 @@ export default function About() {
               <div className="flex flex-wrap gap-1.5">
                 {["DSA", "C", "DevOps", "Japanese"].map((t) => (
                   <span key={t} className="tag tag-amber">{t}</span>
+                ))}
+              </div>
+            </motion.div>
+
+            <motion.div
+              custom={4}
+              variants={fromRight}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, margin: "-40px" }}
+              className="p-4 rounded-xl border border-frame"
+              style={{ background: "var(--surface)" }}
+            >
+              <div className="text-xs text-muted uppercase tracking-widest mb-2 font-medium">
+                Hackathons, 2026
+              </div>
+              <div className="space-y-2">
+                {results.map(({ result, event }) => (
+                  <div key={event}>
+                    <div className="text-sm text-ink font-medium">{result}</div>
+                    <div className="text-xs text-muted leading-relaxed">{event}</div>
+                  </div>
                 ))}
               </div>
             </motion.div>
