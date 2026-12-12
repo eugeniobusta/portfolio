@@ -300,7 +300,7 @@ export default function Contact() {
             <p className="text-xs text-muted leading-relaxed font-mono">
               Response time: usually under 24h.
               <br />
-              I'm based in Europe (CET).
+              I'm based in Dublin (Irish time).
             </p>
           </motion.div>
         </div>
