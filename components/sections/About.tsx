@@ -36,10 +36,10 @@ const stats = [
 
 const experience = [
   {
-    role: "Co-founder & software developer",
-    org: "Bynle",
-    period: "May 2025 – now",
-    detail: "3-person studio building custom websites and web apps for small businesses. 6+ clients.",
+    role: "Junior software engineer",
+    org: "MTMN Digital",
+    period: "Nov 2026 – now",
+    detail: "Part-time engineering role alongside my degree.",
   },
   {
     role: "Undergraduate lab tutor",
@@ -47,6 +47,18 @@ const experience = [
     period: "Sept 2026 – now",
     detail: "Weekly labs (4 h/week) for first-year Computer Programming I and II (Python).",
   },
+  {
+    role: "Co-founder & software developer",
+    org: "Bynle",
+    period: "May 2025 – 2026",
+    detail: "3-person studio building custom websites and web apps for small businesses. 6+ clients.",
+  },
+];
+
+const results = [
+  { result: "2nd place",      event: "Claude Code Impact Lab, with Sundown"  },
+  { result: "Global Nominee", event: "NASA Space Apps Athlone, as team lead" },
+  { result: "Team award",     event: "OSI Hackathon, Spectral Identifier"    },
 ];
 
 export default function About() {
@@ -155,6 +167,28 @@ export default function About() {
               <div className="flex flex-wrap gap-1.5">
                 {["DSA", "C", "DevOps", "Japanese"].map((t) => (
                   <span key={t} className="tag tag-amber">{t}</span>
+                ))}
+              </div>
+            </motion.div>
+
+            <motion.div
+              custom={4}
+              variants={fromRight}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, margin: "-40px" }}
+              className="p-4 rounded-xl border border-frame"
+              style={{ background: "var(--surface)" }}
+            >
+              <div className="text-xs text-muted uppercase tracking-widest mb-2 font-medium">
+                Hackathons, 2026
+              </div>
+              <div className="space-y-2">
+                {results.map(({ result, event }) => (
+                  <div key={event}>
+                    <div className="text-sm text-ink font-medium">{result}</div>
+                    <div className="text-xs text-muted leading-relaxed">{event}</div>
+                  </div>
                 ))}
               </div>
             </motion.div>
